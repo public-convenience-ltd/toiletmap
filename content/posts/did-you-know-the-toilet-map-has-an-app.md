@@ -8,9 +8,9 @@ authors:
 ---
 After years of requests from users and glacial progress from our side, Tony Beaumont, a Computer Science lecturer, was quietly getting on with the work. This is the Toilet Map's official app, available for Apple and Android. Thank you Tony!
 
-We've always said that our data was open for reuse, though it sometimes took an email to find out where said data lurked ([toiletmap.org.uk/API](http://toiletmap.org.uk/API) if anyone's still looking). Over the years, the data has been used by by bus drivers, delivery drivers and railway engineers to find toilets when at work, by students for their thesis, by journalists writing about toilet access, and by councils.
+We've always said that our data was open for reuse, though it sometimes took an email to find out where said data lurked ([toiletmap.org.uk/api](http://toiletmap.org.uk/API) if anyone's still looking). Over the years, the data has been used by by bus drivers, delivery drivers and railway engineers to find toilets when at work, by students for their thesis, by journalists writing about toilet access, and by councils.
 
-In the past year, we've added downloadable .csv and .json files that update daily? weekly? not sure – but the current one is dated this morning. These are great, as they can be opened in Excel, so anyone who likes a spreadsheet but has no knowledge of programming can interrogate, analyse, reuse, or peruse the data.
+In the past year, we've added [downloadable .csv and .json files](https://www.toiletmap.org.uk/dataset) that update daily? weekly? not sure – but the current one is dated this morning. These are great, as they can be opened in Excel, so anyone who likes a spreadsheet but has no knowledge of programming can interrogate, analyse, reuse, or peruse the data.
 
 And people are! Other apps are now popping up that use Toilet Map without us even knowing – which is exactly how open data should work. The Where to Wee app (Apple/Android) by Blessing Fasina, which got great news coverage earlier this year, pulls data from OpenStreetMap, the Toilet Map and community submissions. Several websites also made use of our database to get started, including https://toiletly.app , [spendapenny.uk](http://spendapenny.uk) and [toiletnearme.co.uk](http://toiletnearme.co.uk).
 
