@@ -84,7 +84,7 @@
     "jwks-rsa": "^3.1.0",
     "leaflet": "^1.9.4",
     "leaflet.markercluster": "^1.5.3",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "monaco-editor": "^0.52.2",
     "next": "^15.5.29",
     "next-plausible": "^3.12.4",
