@@ -67,7 +67,9 @@ jobs:
         with:
           build: pnpm build
           start: pnpm start
-          wait-on: 'http://localhost:3000/'
+          # The action's own URL check gives up on the first refused connection on the
+          # current runner image, so wait with the repository's script instead.
+          wait-on: 'pnpm wait-on:server'
           wait-on-timeout: 60
           browser: chrome
           spec: cypress/e2e/**/*.ts
