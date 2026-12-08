@@ -71,7 +71,10 @@ jobs:
           # current runner image, so wait with the repository's script instead.
           wait-on: 'pnpm wait-on:server'
           wait-on-timeout: 60
-          browser: chrome
+          # Cypress 11 resets the browser between specs with a CDP call that Chrome 158+
+          # rejects ("* is not a valid URL", cypress-io/cypress#35195; fixed only in
+          # Cypress 15.21.2 / 16.3.0). Its bundled Electron uses an older Chromium.
+          browser: electron
           spec: cypress/e2e/**/*.ts
           record: true
           parallel: true
