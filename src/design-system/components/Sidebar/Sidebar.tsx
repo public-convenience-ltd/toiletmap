@@ -1,5 +1,6 @@
 import { useState, useRef, useMemo, useEffect } from 'react';
 import dynamic from 'next/dynamic';
+import { useRouter } from 'next/router';
 
 import { useMapState } from '../../../components/MapState';
 
@@ -16,6 +17,14 @@ const Drawer = dynamic(() => import('../Drawer'));
 
 const Sidebar = () => {
   const [mapState, setMapState] = useMapState();
+  const router = useRouter();
+
+  const selectLocation = (searchLocation: { lat: number; lng: number }) => {
+    setMapState({ searchLocation, focus: undefined });
+    if (router.pathname === '/loos/[id]') {
+      void router.push('/');
+    }
+  };
 
   const [isFilterExpanded, setIsFilterExpanded] = useState(false);
   const [isFiltersExpanded, setIsFiltersExpanded] = useState(false);
@@ -59,11 +68,7 @@ const Sidebar = () => {
             <h2>Search</h2>
           </VisuallyHidden>
 
-          <LocationSearch
-            onSelectedItemChange={(searchLocation) =>
-              setMapState({ searchLocation })
-            }
-          />
+          <LocationSearch onSelectedItemChange={selectLocation} />
 
           <div className="sidebar__filter">
             <Button
@@ -132,11 +137,7 @@ const Sidebar = () => {
           <h2 className="sidebar__heading" id="heading-search">
             Search
           </h2>
-          <LocationSearch
-            onSelectedItemChange={(searchLocation) =>
-              setMapState({ searchLocation })
-            }
-          />
+          <LocationSearch onSelectedItemChange={selectLocation} />
           <section aria-labelledby="heading-filters">
             <h2 id="heading-filters">
               <VisuallyHidden as="span">
